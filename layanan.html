@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Produk - Kios Veronica</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+/* HEADER PRODUK */
+
+.header-produk{
+background:#1f5a1f;
+padding:15px 0;
+box-shadow:0 3px 10px rgba(0,0,0,0.2);
+}
+
+.header-container{
+width:90%;
+margin:auto;
+display:flex;
+align-items:center;
+gap:12px;
+}
+
+.logo-produk{
+width:40px;
+height:40px;
+object-fit:contain;
+}
+
+.nama-toko{
+color:white;
+}
+
+.nama-toko h1{
+margin:0;
+font-size:26px;
+}
+
+.nama-toko p{
+margin:0;
+font-size:13px;
+}
+
+/* MENU */
+
+.menu{
+background:#2c7a2c;
+padding:12px;
+text-align:center;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:0 18px;
+font-weight:bold;
+font-size:16px;
+}
+
+.menu a:hover{
+color:#ffd700;
+}
+
+/* JUDUL HALAMAN */
+
+.judul-produk{
+text-align:center;
+margin:30px 0;
+color:white;
+}
+
+/* GRID PRODUK */
+
+.grid-produk{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+width:90%;
+margin:auto;
+}
+
+/* CARD PRODUK */
+
+.card-produk{
+background:white;
+border-radius:12px;
+padding:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card-produk:hover{
+transform:translateY(-6px);
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.card-produk img{
+width:100%;
+height:150px;
+object-fit:cover;
+border-radius:8px;
+}
+
+.card-produk h3{
+margin:10px 0 5px;
+}
+
+.card-produk p{
+color:#2c7a2c;
+font-weight:bold;
+}
+
+/* FOOTER */
+
+.footer{
+background:#222;
+color:white;
+text-align:center;
+padding:15px;
+margin-top:40px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header class="header-produk">
+
+<div class="header-container">
+
+<img src="imagelg/logo.png" class="logo-produk">
+
+<div class="nama-toko">
+<h1>Kios Veronica</h1>
+<p>Kebutuhan harian lengkap & terpercaya</p>
+</div>
+
+</div>
+
+</header>
+
+<nav class="menu">
+<a href="index.html">Beranda</a>
+<a href="produk.html">Produk</a>
+<a href="layanan.html">Layanan</a>
+<a href="tentang.html">Tentang</a>
+<a href="kontak.html">Kontak</a>
+</nav>
+
+<div class="container">
+<div class="overlay">
+
+<h2>Layanan Kami</h2>
+<p>Kami menyediakan berbagai layanan untuk memudahkan pelanggan.</p>
+
+<div class="produk">
+
+<div class="card">
+<h3>Pesan via WhatsApp</h3>
+<p>Pesan produk dengan mudah melalui WhatsApp.</p>
+</div>
+
+<div class="card">
+<h3>Delivery</h3>
+<p>Kami menyediakan layanan antar barang ke rumah.</p>
+</div>
+
+<div class="card">
+<h3>Pembelian Grosir</h3>
+<p>Tersedia harga khusus untuk pembelian banyak.</p>
+</div>
+
+</div>
+
+<h2>Lokasi Kios Kami</h2>
+<p>Temukan lokasi kios kami melalui peta di bawah ini.</p>
+
+<div style="margin-top:20px;">
+<iframe 
+src="https://www.google.com/maps?q=Manado&output=embed"
+width="100%" 
+height="400" 
+style="border:0; border-radius:10px;" 
+allowfullscreen="" 
+loading="lazy">
+</iframe>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>© 2026 Kios Veronica</p>
+</footer>
+
+</body>
+</html>
+```

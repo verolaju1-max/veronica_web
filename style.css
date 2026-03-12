@@ -1,0 +1,355 @@
+header{
+text-align:center;
+padding:20px;
+}
+
+.judul h1{
+margin:0;
+animation:glow 2s infinite;
+font-family:'Sacramento', cursive;
+font-size:50px;
+font-weight:bold;
+color:white;
+letter-spacing:2px;
+text-shadow:
+0 0 5px #fff,
+0 0 10px #ffd700,
+0 0 20px #ffd700;
+margin:0;
+}
+
+nav{
+background:transparent !important;
+}
+
+/* menu */
+nav a{
+color:black !important;
+text-decoration:none;
+margin:0 20px;
+font-weight:bold;
+font-size:18px;
+letter-spacing:1px;
+position:relative;
+transition:0.3s;
+}
+
+/* efek hover */
+nav a:hover{
+color:#ffd700;
+}
+
+/* garis animasi */
+nav a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-4px;
+width:0%;
+height:2px;
+background:#ffd700;
+transition:0.3s;
+}
+
+nav a:hover::after{
+width:100%;
+}
+
+.overlay{
+max-width:1400px;
+width:95%;
+margin:40px auto;
+padding:30px;
+background:rgba(0,0,0,0.85);
+border-radius:15px;
+color:white;
+}
+
+.container{
+max-width:1200px;
+margin:auto;
+}
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#f5f5f5;
+overflow-x:hidden;
+}
+
+.card{
+background:rgba(255,255,255,0.85);
+padding:15px;
+border-radius:15px;
+width:100px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+.card img{
+width:100%;
+aspect-ratio:1/1;
+object-fit:cover;
+border-radius:8px;
+}
+
+.card:hover img{
+transform:scale(1.05);
+}
+
+.card h3{
+margin:10px 0 5px;
+color:#007BFF;
+}
+
+.card p{
+color:#2c7a2c;
+font-weight:bold;
+font-size:16px;
+}
+
+.promo{
+background:rgba(255,255,255,0.2);
+backdrop-filter:blur(5px);
+padding:10px;
+border-radius:10px;
+text-align:center;
+}
+
+.produk{
+display:flex;
+gap:20px;
+flex-wrap:wrap;
+justify-content:center;
+}
+
+/* teks berjalan */
+.promo-text{
+display:inline-block;
+white-space:nowrap;
+padding-left:100%;
+animation:jalan 12s linear infinite;
+}
+
+/* efek neon */
+.glow-text{
+color:white;
+text-shadow:
+0 0 5px white,
+0 0 10px yellow,
+0 0 20px orange,
+0 0 30px red;
+animation:blink 1s infinite alternate;
+}
+
+@keyframes jalan{
+0%{
+transform:translateX(0);
+}
+100%{
+transform:translateX(-100%);
+}
+}
+
+@keyframes blink{
+0%{
+opacity:0.5;
+}
+100%{
+opacity:1;
+}
+
+/* Tampilan smartphone */
+@media (max-width:600px){
+
+.produk{
+display:grid;
+grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+gap:12px;
+}
+
+.card{
+width:100%;
+}
+
+.overlay{
+width:95%;
+padding:15px;
+}
+
+}
+
+@media (max-width:600px){
+
+.produk{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:12px;
+}
+
+.card{
+width:100%;
+}
+
+}
+
+/* ===================== */
+/* HEADER HALAMAN PRODUK */
+/* ===================== */
+
+/* HEADER TRANSPARAN */
+
+.header-produk{
+position:sticky;
+top:0;
+width:100%;
+background:rgba(0,0,0,0.4);
+backdrop-filter:blur(8px);
+padding:12px 0;
+z-index:1000;
+}
+
+/* CONTAINER HEADER */
+
+.header-container{
+width:90%;
+margin:auto;
+display:flex;
+align-items:center;
+justify-content:space-between;
+}
+
+/* LOGO */
+
+.logo-produk{
+width:38px;
+height:38px;
+object-fit:contain;
+}
+
+/* NAMA TOKO */
+
+.nama-toko{
+color:white;
+}
+
+.nama-toko h1{
+margin:0;
+font-size:24px;
+}
+
+.nama-toko p{
+margin:0;
+font-size:12px;
+color:#ddd;
+}
+
+/* MENU */
+
+.menu{
+background:transparent;
+padding:12px;
+text-align:center;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:0 18px;
+font-weight:bold;
+font-size:16px;
+position:relative;
+}
+
+/* ANIMASI MENU */
+
+.menu a::after{
+content:"";
+position:absolute;
+left:0;
+bottom:-5px;
+width:0%;
+height:2px;
+background:#ffd700;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#ffd700;
+}
+
+.menu a:hover::after{
+width:100%;
+}
+
+/* ===================== */
+/* MENU NAVIGASI */
+/* ===================== */
+
+.menu{
+background:#2c7a2c;
+padding:12px;
+text-align:center;
+}
+
+.menu a{
+color:white;
+text-decoration:none;
+margin:0 18px;
+font-weight:bold;
+font-size:16px;
+transition:0.3s;
+}
+
+.menu a:hover{
+color:#ffd700;
+}
+
+body{
+background-image:url("imagebg/bg.png");
+background-size:cover;
+background-position:center;
+background-attachment:fixed;
+}
+
+
+/* ===================== */
+/* JUDUL HALAMAN */
+/* ===================== */
+
+.judul-produk{
+text-align:center;
+margin:30px 0;
+color:white;
+}
+
+/* ===================== */
+/* GRID PRODUK */
+/* ===================== */
+
+.grid-produk{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+width:90%;
+margin:auto;
+}
+
+/* ===================== */
+/* CARD PRODUK */
+/* ===================== */
+
+.card-produk{
+background:white;
+border-radius:12px;
+padding:15px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+
